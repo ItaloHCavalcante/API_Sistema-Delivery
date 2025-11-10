@@ -6,10 +6,10 @@
             "server": "localhost",
             "port": 5432,
             "driver": "PostgreSQL",
-            "name": "delivery db",
-            "database": "postgres",
-            "password": "deliverydb123",
-            "username": "postgres"
+            "name": "Sistema-Delivery",
+            "database": "deliverydb",
+            "username": "postgres",
+            "password": "deliverydb123"
         }
     ]
 }
